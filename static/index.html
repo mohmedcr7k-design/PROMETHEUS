@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <title>PROMETHEUS — Intelligence Orchestration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="/">
+      <span class="brand-mark">P</span>
+      <span><b>PROMETHEUS</b><small>INTELLIGENCE ORCHESTRATION</small></span>
+    </a>
+    <div class="top-status"><i></i><span id="systemStatus">النظام جاهز</span></div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span></span> THE AUTONOMOUS WORKSHOP</div>
+      <h1>حوّل المهمة إلى <em>خطة عمل.</em></h1>
+      <p>نواة تنسّق وكلاء متخصصين لتحليل المهام وتصميم الحلول ومراجعة المخاطر.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="section-head">
+        <div><span class="kicker">MISSION CONTROL</span><h2>مركز قيادة المهام</h2></div>
+        <span class="version">BUILD 0.1.0</span>
+      </div>
+      <form id="taskForm">
+        <label for="taskInput">ما المهمة التي تريد من PROMETHEUS تحليلها؟</label>
+        <textarea id="taskInput" minlength="8" maxlength="2000" required placeholder="مثال: صمّم أداة تساعد المتاجر الصغيرة على تنظيم طلبات العملاء..."></textarea>
+        <div class="form-bottom">
+          <span class="hint">حتى 2000 حرف · لن يُنفّذ أي كود في هذا الإصدار</span>
+          <button id="runButton" type="submit"><span>حلّل المهمة</span><b>←</b></button>
+        </div>
+      </form>
+    </section>
+
+    <section id="results" class="results hidden" aria-live="polite">
+      <div class="section-head">
+        <div><span class="kicker">AGENT NETWORK</span><h2>شبكة الوكلاء</h2></div>
+        <span id="modeTag" class="mode-tag">DEMO</span>
+      </div>
+      <div id="summary" class="summary"></div>
+      <div id="agentGrid" class="agent-grid"></div>
+      <div class="next-panel">
+        <h3>الخطوات التالية</h3>
+        <ol id="nextSteps"></ol>
+      </div>
+      <p id="notice" class="notice"></p>
+    </section>
+
+    <footer>
+      <span>MOHAMED DIGITAL</span>
+      <span>BUILT FOR CONTROLLED INTELLIGENCE</span>
+    </footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
